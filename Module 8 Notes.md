@@ -75,7 +75,7 @@ Do not use when:
 #### Billing
 
 Multiple factors influence the cost of RDS
-
+    
 - Clock hour billing - resources incur charges when running
 - Database characteristics effect cost
 - DB Purchase Type

@@ -93,6 +93,26 @@ Data transfer
 - Data is redundantly stored in the Region
 
 Data can be accessed via AWS Management Console, AWS Command Line Interface, or the SDK.
+-Objects can be any data file, e.g images, videos or server logs
+-Data is not associated with any particular server and you dont need to manage any infrastructure.
+-Data is stored redundantly across multiple facilities and multiple devices.
+-You get fine grained access control using IAM POLICES, Amazon S3 bucket policies
+-yOU CAN ENCRypt your data in transit or at rest
+
+Amazon S3 offers a range of object level storage classes:
+1. Amazon S3 Standard : 
+2. Amazon S3 Intelligent-Tiering
+3. Amazon S3 Standard-Infrequent Access (S-IA)
+4. Amazon S3 One Zone-Infrequent Access (S-OIA)
+5. Amazon S3 Glacier
+6. Amazon S3 Glacier Deep Archive
+
+Amazon S3 Bucket URLs
+To upload your data:
+1. Create a bucket in an AWS Region
+2. Upload almost any number of objects to the bucket
+
+
 
 Common Use Cases and Scenarios
 
@@ -133,7 +153,7 @@ You do not pay for
 
 ## Section 3: Amazon Elastic File System
 
-[Amazon Elastic File System (Amazon EFS)](https://aws.amazon.com/efs/) provides a simple, scalable, fully managed elastic NFS file system for use with AWS Cloud services and on-premises resources. It is built to scale on demand to petabytes without disrupting applications, growing and shrinking automatically as you add and remove files, eliminating the need to provision and manage capacity to accommodate growth.
+[Amazon Elastic File System (Amazon EFS)](https://aws.amazon.com/efs/) provides a simple, scalable, fully managed elastic NFS(Network File System ) file system for use with AWS Cloud services and on-premises resources. It is built to scale on demand to petabytes without disrupting applications, growing and shrinking automatically as you add and remove files, eliminating the need to provision and manage capacity to accommodate growth.
 
 ### **EFS Features**
 
@@ -152,6 +172,18 @@ You do not pay for
 3. Connect your Amazon EC2 instances to the mount targets
 4. Verify the resources and protection of your AWS account
 
+Amazon EFS resources
+File System
+ - Mount target
+ -Subnet ID
+ -Security grups
+ -One or more per file system
+ -Create in a VPC subnet
+ -One per Availability Zone
+ -must be in the same VPC
+Tags
+ -Key-value pairs
+ 
 <br/>
 
 ## Section 4: Amazon S3 Glacier
